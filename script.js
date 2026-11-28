@@ -7,8 +7,8 @@ const SITE_CONFIG = {
     instagram: "https://www.instagram.com/chamathndissanayake/",
     whatsapp: "https://wa.me/94712200190"
   },
-  // Put your signed/public Android APK at downloads/flashdrop-android.apk
-  androidDownload: "downloads/flashdrop-android.apk"
+  // Download the ZIP package from the downloads folder
+  androidDownload: "downloads/flashdrop-android.zip"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
