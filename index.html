@@ -1,51 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
 <head>
-
-  
-<script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "WebSite",
-"name": "FlashDrop",
-"alternateName": "FlashDrop Official",
-"url": "https://flashdropweb.netlify.app/"
-}
-</script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <meta name="theme-color" content="#050505">
 
-  <!-- SEO -->
-  <title>FlashDrop - Offline File Sharing for Android</title>
+  <!-- Primary SEO -->
+  <title>FlashDrop | Offline File Sharing App for Android</title>
 
-  <meta name="description" content="Discover FlashDrop, an Android app for sharing photos, videos, audio, documents and APK files directly between nearby devices using Wi-Fi Direct, without internet or mobile data.">
+  <meta name="description" content="FlashDrop is an Android offline file sharing app that lets you transfer photos, videos, audio, documents and APK files directly between nearby devices using Wi-Fi Direct, without internet or mobile data.">
 
-  <meta name="robots" content="index, follow, max-image-preview:large">
-
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="FlashDrop">
+  <meta name="application-name" content="FlashDrop">
 
   <link rel="canonical" href="https://flashdropweb.netlify.app/">
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Website and App Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://flashdropweb.netlify.app/#website",
+        "name": "FlashDrop",
+        "alternateName": "FlashDrop Official",
+        "url": "https://flashdropweb.netlify.app/",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://flashdropweb.netlify.app/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://flashdropweb.netlify.app/#organization",
+        "name": "FlashDrop",
+        "url": "https://flashdropweb.netlify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://flashdropweb.netlify.app/assets/flashdrop-logo.jpg"
+        },
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61594987511247",
+          "https://www.tiktok.com/@flashdrop_official"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://flashdropweb.netlify.app/#app",
+        "name": "FlashDrop",
+        "alternateName": "FlashDrop Offline File Sharing",
+        "url": "https://flashdropweb.netlify.app/",
+        "description": "FlashDrop is an Android application for sharing files directly between nearby devices using Wi-Fi Direct without requiring an internet connection or mobile data.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android",
+        "image": "https://flashdropweb.netlify.app/assets/flashdrop-logo.jpg",
+        "featureList": [
+          "Offline file sharing",
+          "Wi-Fi Direct device connection",
+          "Photo and video sharing",
+          "Audio and document sharing",
+          "Android APK sharing",
+          "Nearby device discovery",
+          "Local device-to-device messaging"
+        ],
+        "publisher": {
+          "@id": "https://flashdropweb.netlify.app/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://flashdropweb.netlify.app/#website"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://flashdropweb.netlify.app/#webpage",
+        "url": "https://flashdropweb.netlify.app/",
+        "name": "FlashDrop | Offline File Sharing App for Android",
+        "description": "Official website of FlashDrop, an Android app for direct offline file sharing using Wi-Fi Direct.",
+        "isPartOf": {
+          "@id": "https://flashdropweb.netlify.app/#website"
+        },
+        "mainEntity": {
+          "@id": "https://flashdropweb.netlify.app/#app"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FlashDrop - Offline File Sharing for Android">
-  <meta property="og:description" content="Share photos, videos, documents and APK files directly between nearby Android devices using Wi-Fi Direct. No internet required.">
+  <meta property="og:title" content="FlashDrop | Offline File Sharing App for Android">
+  <meta property="og:description" content="Share photos, videos, audio, documents and APK files directly between nearby Android devices using Wi-Fi Direct. No internet or mobile data required.">
   <meta property="og:url" content="https://flashdropweb.netlify.app/">
   <meta property="og:site_name" content="FlashDrop">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://flashdropweb.netlify.app/assets/flashdrop-logo.jpg">
+  <meta property="og:image:alt" content="FlashDrop official app logo">
 
   <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="FlashDrop - Offline File Sharing">
-  <meta name="twitter:description" content="Share files directly between nearby Android devices using Wi-Fi Direct.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FlashDrop | Offline File Sharing">
+  <meta name="twitter:description" content="Transfer files between nearby Android devices using Wi-Fi Direct without internet or mobile data.">
   <meta name="twitter:image" content="https://flashdropweb.netlify.app/assets/flashdrop-logo.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="/assets/flashdrop-logo.jpg">
+  <link rel="apple-touch-icon" href="/assets/flashdrop-logo.jpg">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,6 +120,7 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 
 <body>
   <div class="noise"></div>
